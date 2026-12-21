@@ -1,5 +1,7 @@
 # Reforger operations playbook
 
+These are historical observations. Start new work with [workspace setup](workspace-setup.md) and the [shared playbook](https://github.com/mortal414/reforger-agent-harness/blob/main/docs/operations-playbook.md). Machine-specific observations may also be available in `operations-playbook.local.md`.
+
 This is the working record for making local mod experiments repeatable. It records what we observed on this Windows machine separately from commands documented by Bohemia. Update an entry after a real run; do not treat a Workshop description as a gameplay test.
 
 ## Current machine

@@ -13,3 +13,6 @@ __pycache__/
 *.pak
 /recordings/
 /CON
+/README.local.md
+/docs/*.local.md
+/reforger-workflows.local.json
