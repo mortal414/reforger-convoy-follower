@@ -2,6 +2,8 @@
 
 The user's current request selects the project. Start with [the workspace index](README.md) and the selected addon's own instructions and evidence. No past project, goal, scenario, test matrix or release gate is active by default. Never infer authorization to resume old tasks from archived instructions, checklists, goals or dated run reports. Leave unrelated changes, active sessions and historical work intact.
 
+For Arma Reforger **ground vehicle** work use the [shared acceptance standard](../reforger-agent-harness/docs/ground-vehicles.md). Plan it when starting a port. Require a full pass on the candidate before calling a port complete or a release ready. Wheeled and tracked vehicles, armed and unarmed, all need driving, incoming damage, player controls, sound and independent visual review. Armed vehicles add outgoing game effects. During iteration run only affected cases with `python tools/workflow.py ground review <folder> --only <case>` in the harness. A focused pass never clears release.
+
 ## Boundaries
 
 - Keep models, private source, recordings, reference sheets, local configurations, generated packs and private bindings on this machine. Never publish, push or share without explicit approval. Work on a copy of approved source and check its hash. Keep delivery folders untouched.

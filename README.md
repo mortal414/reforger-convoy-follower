@@ -2,6 +2,8 @@
 
 Start with [clean setup](docs/workspace-setup.md) and the [workspace instructions](AGENTS.md). The current request selects the addon. Past projects and test scenarios stay inactive unless requested.
 
+For armed or unarmed ground vehicles, start with [the shared port and release standard](https://github.com/mortal414/reforger-agent-harness/blob/main/docs/ground-vehicles.md). Use focused checks while iterating.
+
 ## Working on an addon
 
 - Use the [Reforger Agent Harness](https://github.com/mortal414/reforger-agent-harness) for [workflows](https://github.com/mortal414/reforger-agent-harness/blob/main/docs/workflows.md), [feature recipes](https://github.com/mortal414/reforger-agent-harness/blob/main/docs/feature-recipes.md) and current validation tools. A new project can use the harness independently.
